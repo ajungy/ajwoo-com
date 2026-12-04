@@ -6,7 +6,7 @@ import { AppCard } from '@/components/AppCard';
 import { StaggerReveal } from '@/components/StaggerReveal';
 import type { App } from '@/content/apps';
 
-const featuredSlugs = ['convert', 'capture', 'dictate', 'narrate', 'letter', 'request'];
+const featuredSlugs = ['convert', 'dictate', 'capture', 'narrate', 'letter', 'request'];
 const gridClassName = 'grid grid-cols-1 gap-8 medium:grid-cols-2 expanded:grid-cols-3';
 
 export function AppsCatalog({ apps }: { apps: App[] }) {

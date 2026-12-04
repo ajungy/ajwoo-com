@@ -114,7 +114,7 @@ export default function Home() {
         </section>
         <div className="mx-auto max-w-app px-page">
           <SkillsSection />
-          <FeaturedApp apps={['convert', 'capture', 'dictate', 'narrate', 'letter'].flatMap(
+          <FeaturedApp apps={['convert', 'dictate', 'capture', 'narrate', 'letter'].flatMap(
             (slug) => apps.filter((app) => app.slug === slug)
           )} />
 
